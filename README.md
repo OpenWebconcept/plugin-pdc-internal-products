@@ -21,6 +21,12 @@ In order to make a request to one of the endpoints provided by this plugin user 
 
 See this wordpress [documentation](https://make.wordpress.org/core/2020/11/05/application-passwords-integration-guide/) on Application Passwords for a detailed instruction on how to set this up.
 
+## Requirements ##
+
+The following plugins must be installed and active:
+
+* [OpenPDC Base](https://github.com/OpenWebconcept/plugin-pdc-base)
+
 ## How do I get set up? ##
 
 * Unzip and/or move all files to the /wp-content/plugins/pdc-internal-products directory
