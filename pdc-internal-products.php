@@ -5,6 +5,7 @@
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Splits all of the PDC items in two distinct types: internal and/or external products.
  * Version:           3.2.0
+ * Requires Plugins:  pdc-base
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
  * License:           GPL-3.0

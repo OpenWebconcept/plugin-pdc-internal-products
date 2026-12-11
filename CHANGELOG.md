@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Version 3.3.0
+
+### Chore
+
+-   Declare OpenPDC Base in the `Requires Plugins` plugin header
+
 ## Version 3.2.0
 
 ### Feat
